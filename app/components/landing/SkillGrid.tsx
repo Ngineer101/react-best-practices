@@ -40,35 +40,28 @@ export function SkillGrid({ skills }: SkillGridProps) {
 function SkillCardItem({ skill, index }: { skill: SkillCard; index: number }) {
   const categoryConfig = CATEGORY_CONFIG[skill.category]
 
-  // Impact determines the accent color (subtle, muted tones)
+  // Impact determines the accent color (very subtle, tinted)
   const impactAccent = {
     CRITICAL: {
-      border: 'border-l-red-400/50',
-      glow: 'hover:shadow-red-500/5',
+      border: 'border-l-red-300/25',
     },
     HIGH: {
-      border: 'border-l-orange-400/50',
-      glow: 'hover:shadow-orange-500/5',
+      border: 'border-l-orange-300/25',
     },
     'MEDIUM-HIGH': {
-      border: 'border-l-amber-400/50',
-      glow: 'hover:shadow-amber-500/5',
+      border: 'border-l-amber-300/25',
     },
     MEDIUM: {
-      border: 'border-l-yellow-400/50',
-      glow: 'hover:shadow-yellow-500/5',
+      border: 'border-l-yellow-300/25',
     },
     'LOW-MEDIUM': {
-      border: 'border-l-lime-400/50',
-      glow: 'hover:shadow-lime-500/5',
+      border: 'border-l-lime-300/25',
     },
     LOW: {
-      border: 'border-l-emerald-400/50',
-      glow: 'hover:shadow-emerald-500/5',
+      border: 'border-l-emerald-300/25',
     },
   }[skill.impact] || {
-    border: 'border-l-gray-500/50',
-    glow: '',
+    border: 'border-l-gray-400/25',
   }
 
   return (
@@ -82,9 +75,8 @@ function SkillCardItem({ skill, index }: { skill: SkillCard; index: number }) {
           className={`
             group relative h-full p-5 rounded-xl
             bg-white/[0.02] hover:bg-white/[0.04]
-            border border-l-[3px] border-white/[0.04] ${impactAccent.border}
+            border border-l-2 border-white/[0.04] ${impactAccent.border}
             transition-all duration-300
-            hover:shadow-xl ${impactAccent.glow}
           `}
         >
           {/* Header: Category badge only */}
