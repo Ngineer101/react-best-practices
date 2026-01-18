@@ -168,11 +168,38 @@ export function Hero({ totalSkills, categories }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed"
+          className="text-lg md:text-xl text-gray-400 mb-6 max-w-2xl mx-auto leading-relaxed"
         >
           Interactive visualizations of performance patterns and best practices.
           <br className="hidden sm:block" />
           See the wrong way, then watch it transform into the right way.
+        </motion.p>
+
+        {/* Attribution */}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.35 }}
+          className="text-sm text-gray-500 mb-12"
+        >
+          Based on{' '}
+          <a
+            href="https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-white transition-colors underline underline-offset-2"
+          >
+            React Best Practices
+          </a>
+          {' '}by{' '}
+          <a
+            href="https://github.com/vercel-labs"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-white transition-colors underline underline-offset-2"
+          >
+            Vercel
+          </a>
         </motion.p>
 
         {/* Stats */}
